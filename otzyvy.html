@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Отзывы — Пилка</title>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@600;700&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="logo" href="index.html"><img src="images/logo.png" alt="Пилка" onerror="this.outerHTML='<span class=&quot;logo-text&quot;>Пилка</span>'"></a>
+    <nav class="nav" aria-label="Основное меню">
+      <a href="index.html">Главная</a>
+      <a href="uslugi.html">Услуги</a>
+      <a href="galereya.html">Галерея</a>
+      <a href="mastera.html">Мастера</a>
+      <a href="otzyvy.html" class="active">Отзывы</a>
+      <a href="zapis.html">Запись</a>
+      <a href="kontakty.html">Контакты</a>
+    </nav>
+    <div class="sbox"><input type="search" id="searchInput" placeholder="Поиск…" aria-label="Поиск"><div class="sres" id="searchResults"></div></div>
+  </div>
+</header>
+
+<main>
+  <div class="sec box">
+    <h2 class="st">Отзывы</h2>
+    <p class="ss">Что говорят гости</p>
+    <div class="cards c3" id="reviewsList"></div>
+    <h3 class="st" style="font-size:1.4rem;margin-top:40px">Оставить отзыв</h3>
+    <form class="frm" id="reviewForm" data-validate>
+      <div class="ff"><label for="reviewName">Имя</label><input type="text" id="reviewName" required><div class="ferr">Заполните поле</div></div>
+      <div class="ff"><label for="reviewText">Отзыв</label><textarea id="reviewText" rows="3" required></textarea><div class="ferr">Заполните поле</div></div>
+      <button type="submit" class="btn btn-p">Отправить отзыв</button>
+      <div class="fsucc">Спасибо! Отзыв добавлен.</div>
+    </form>
+  </div>
+</main>
+
+<footer class="ft">
+  <div class="ft-in">
+    <div>
+      <div class="ft-logo"><img src="images/logo.png" alt="Пилка" onerror="this.style.display='none'"></div>
+      <p>Маникюрный салон «Пилка» — красота, чистота и забота.</p>
+      <p>ИП Гриднева Александра Денисовна<br>E-mail: <a href="mailto:sasagridneva013@gmail.com" style="color:#fff">sasagridneva013@gmail.com</a></p>
+    </div>
+    <div><h4>Разделы</h4>
+      <a href="uslugi.html">Услуги</a><a href="galereya.html">Галерея</a><a href="mastera.html">Мастера</a>
+      <a href="otzyvy.html">Отзывы</a><a href="zapis.html">Запись</a><a href="kontakty.html">Контакты</a>
+    </div>
+    <div><h4>Обратная связь</h4>
+      <form class="ft-f" data-validate data-mail="sasagridneva013@gmail.com">
+        <textarea rows="2" placeholder="Отзыв или замечание" required aria-label="Отзыв или замечание"></textarea>
+        <input type="email" placeholder="Ваш e-mail" required aria-label="Ваш e-mail">
+        <button type="submit">Отправить</button>
+        <div class="fsucc">Спасибо!</div>
+      </form>
+    </div>
+  </div>
+  <div class="ft-b"><span>© 2026 Пилка</span><span>Разработчик: Гриднева Александра Денисовна, <a href="mailto:sasagridneva013@gmail.com" style="color:#fff">sasagridneva013@gmail.com</a></span></div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

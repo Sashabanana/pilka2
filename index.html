@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Пилка — маникюрный салон</title>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@600;700&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="logo" href="index.html" aria-label="Пилка — на главную">
+      <img src="images/logo.png" alt="Пилка — маникюрный салон" onerror="this.outerHTML='<span class=&quot;logo-text&quot;>Пилка</span>'">
+    </a>
+    <nav class="nav" aria-label="Основное меню">
+      <a href="index.html" class="active">Главная</a>
+      <a href="uslugi.html">Услуги</a>
+      <a href="galereya.html">Галерея</a>
+      <a href="mastera.html">Мастера</a>
+      <a href="otzyvy.html">Отзывы</a>
+      <a href="zapis.html">Запись</a>
+      <a href="kontakty.html">Контакты</a>
+    </nav>
+    <div class="sbox">
+      <input type="search" id="searchInput" placeholder="Поиск…" aria-label="Поиск по сайту">
+      <div class="sres" id="searchResults"></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="hero" style="background-image:url('images/hero-bg.jpg')">
+    <h1>Пилка — <em>студия красоты</em></h1>
+    <p>Маникюр, наращивание и уход за ногтями — спокойно, чисто и по-доброму. Студия, где вам уделяют время и делают красиво.</p>
+    <div class="ha">
+      <a href="zapis.html" class="btn btn-p">Записаться</a>
+      <a href="uslugi.html" class="btn btn-o">Услуги и цены</a>
+    </div>
+  </div>
+
+  <div class="sec box">
+    <h2 class="st">О студии</h2>
+    <p class="ss">Немного о нас</p>
+    <div class="about">
+      <h3>Пилка — маникюрный салон в центре города</h3>
+      <p>Мы — небольшая уютная студия, где каждый гость чувствует себя как дома. Наша главная задача — не просто сделать красивый маникюр, а подарить ощущение спокойствия и заботы.</p>
+      <p>В студии работают опытные мастера с профильным образованием. Мы используем только проверенные материалы и профессиональную косметику, а инструменты проходят полный цикл стерилизации: дезинфекция, ультразвуковая мойка, сухожаровой шкаф.</p>
+      <p>Каждое посещение начинается с чашки чая или кофе и разговора о ваших пожеланиях. Мы внимательно относимся к форме, длине и дизайну — подбираем то, что подойдёт именно вам.</p>
+      <p>Наша студия — это про заботу, чистоту и удовольствие от результата. Приходите — и убедитесь сами.</p>
+    </div>
+  </div>
+
+  <div class="sec box">
+    <h2 class="st">Почему мы</h2>
+    <p class="ss">Спокойно, чисто, по-доброму</p>
+    <div class="cards c3">
+      <div class="card"><span class="ic">🌸</span><h3>Гарантия 7 дней</h3><p>Если покрытие скололось не по вашей вине — поправим бесплатно в течение недели.</p></div>
+      <div class="card"><span class="ic">✨</span><h3>Стерильность</h3><p>Индивидуальный набор инструментов, крафт-пакеты, сухожаровой шкаф. Пакет вскрываем при вас.</p></div>
+      <div class="card"><span class="ic">💛</span><h3>Профкосметика</h3><p>Работаем на проверенных марках — бережно к коже рук и ногтям.</p></div>
+      <div class="card"><span class="ic">⏰</span><h3>Удобное время</h3><p>Работаем ежедневно с 10:00 до 20:00, записывайтесь на удобный слот.</p></div>
+      <div class="card"><span class="ic">🎨</span><h3>Авторский дизайн</h3><p>Подберём дизайн под ваш стиль: от классического френча до трендовых эффектов.</p></div>
+      <div class="card"><span class="ic">🤝</span><h3>Индивидуальный подход</h3><p>Уделяем время каждому гостю — без спешки и суеты.</p></div>
+    </div>
+  </div>
+
+  <div class="sec box">
+    <h2 class="st">Частые вопросы</h2>
+    <p class="ss">Коротко о важном</p>
+    <div class="faq">
+      <div class="faq-item"><button class="faq-q">Как записаться?<span class="arr">▾</span></button><div class="faq-a"><p>Через форму «Онлайн-запись» на сайте, по телефону или в мессенджерах. Выберете услугу, мастера и удобное время.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Есть ли гарантия на покрытие?<span class="arr">▾</span></button><div class="faq-a"><p>Да, гарантия 7 дней. Если покрытие скололось не по вашей вине — поправим бесплатно.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Сколько длится маникюр?<span class="arr">▾</span></button><div class="faq-a"><p>Маникюр с покрытием — около 1,5 часов, без покрытия — примерно 1 час.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Какие способы оплаты?<span class="arr">▾</span></button><div class="faq-a"><p>Наличные, банковские карты, СБП. Можно оплатить подарочным сертификатом.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Можно ли прийти с ребёнком?<span class="arr">▾</span></button><div class="faq-a"><p>Да. Предупредите при записи — подберём удобное время и подготовим детскую зону.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Где находится студия?<span class="arr">▾</span></button><div class="faq-a"><p>ул. Примерная, 1 — центр города. Точный адрес и схему проезда смотрите в разделе «Контакты».</p></div></div>
+    </div>
+  </div>
+</main>
+
+<footer class="ft">
+  <div class="ft-in">
+    <div>
+      <div class="ft-logo"><img src="images/logo.png" alt="Пилка" onerror="this.style.display='none'"></div>
+      <p>Маникюрный салон «Пилка» — красота, чистота и забота.</p>
+      <p>ИП Гриднева Александра Денисовна<br>E-mail: <a href="mailto:sasagridneva013@gmail.com" style="color:#fff">sasagridneva013@gmail.com</a></p>
+    </div>
+    <div><h4>Разделы</h4>
+      <a href="uslugi.html">Услуги</a><a href="galereya.html">Галерея</a><a href="mastera.html">Мастера</a>
+      <a href="otzyvy.html">Отзывы</a><a href="zapis.html">Запись</a><a href="kontakty.html">Контакты</a>
+    </div>
+    <div><h4>Обратная связь</h4>
+      <form class="ft-f" data-validate data-mail="sasagridneva013@gmail.com">
+        <textarea rows="2" placeholder="Отзыв или замечание" required aria-label="Отзыв или замечание"></textarea>
+        <input type="email" placeholder="Ваш e-mail" required aria-label="Ваш e-mail">
+        <button type="submit">Отправить</button>
+        <div class="fsucc">Спасибо!</div>
+      </form>
+    </div>
+  </div>
+  <div class="ft-b"><span>© 2026 Пилка</span><span>Разработчик: Гриднева Александра Денисовна, <a href="mailto:sasagridneva013@gmail.com" style="color:#fff">sasagridneva013@gmail.com</a></span></div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

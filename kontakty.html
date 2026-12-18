@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Контакты — Пилка</title>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@600;700&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="logo" href="index.html"><img src="images/logo.png" alt="Пилка" onerror="this.outerHTML='<span class=&quot;logo-text&quot;>Пилка</span>'"></a>
+    <nav class="nav" aria-label="Основное меню">
+      <a href="index.html">Главная</a>
+      <a href="uslugi.html">Услуги</a>
+      <a href="galereya.html">Галерея</a>
+      <a href="mastera.html">Мастера</a>
+      <a href="otzyvy.html">Отзывы</a>
+      <a href="zapis.html">Запись</a>
+      <a href="kontakty.html" class="active">Контакты</a>
+    </nav>
+    <div class="sbox"><input type="search" id="searchInput" placeholder="Поиск…" aria-label="Поиск"><div class="sres" id="searchResults"></div></div>
+  </div>
+</header>
+
+<main>
+  <div class="lay">
+    <aside class="snav" aria-label="Вспомогательное меню">
+      <h3>На странице</h3>
+      <a href="#adres">Адрес</a>
+      <a href="#telefon">Телефон</a>
+      <a href="#chasy">Часы работы</a>
+      <a href="#messengers">Мессенджеры</a>
+    </aside>
+    <div>
+      <h2 class="st" style="text-align:left">Контакты</h2>
+      <p class="ss" style="text-align:left">Мы рядом — ждём вас в гости</p>
+      <div class="cg">
+        <div class="cc" id="adres"><span class="ic">📍</span><h3>Адрес</h3><p>ул. Примерная, 1<br>2 этаж, кабинет 3</p></div>
+        <div class="cc" id="telefon"><span class="ic">📞</span><h3>Телефон</h3><p>+7 (900) 000-00-00</p></div>
+        <div class="cc" id="chasy"><span class="ic">🕘</span><h3>Часы работы</h3><p>Ежедневно<br>10:00–20:00</p></div>
+        <div class="cc" id="messengers"><span class="ic">💬</span><h3>Мессенджеры</h3><p>Telegram, WhatsApp<br>по тому же номеру</p></div>
+      </div>
+      <div class="about">
+        <h3>Как добраться</h3>
+        <p>Студия находится в центре города. Ближайшая остановка общественного транспорта — в 3 минутах ходьбы. Рядом есть бесплатная парковка для гостей.</p>
+        <p>Если вы идёте впервые — позвоните, мы подробно объясним, как нас найти.</p>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="ft">
+  <div class="ft-in">
+    <div>
+      <div class="ft-logo"><img src="images/logo.png" alt="Пилка" onerror="this.style.display='none'"></div>
+      <p>Маникюрный салон «Пилка» — красота, чистота и забота.</p>
+      <p>ИП Гриднева Александра Денисовна<br>E-mail: <a href="mailto:sasagridneva013@gmail.com" style="color:#fff">sasagridneva013@gmail.com</a></p>
+    </div>
+    <div><h4>Разделы</h4>
+      <a href="uslugi.html">Услуги</a><a href="galereya.html">Галерея</a><a href="mastera.html">Мастера</a>
+      <a href="otzyvy.html">Отзывы</a><a href="zapis.html">Запись</a><a href="kontakty.html">Контакты</a>
+    </div>
+    <div><h4>Обратная связь</h4>
+      <form class="ft-f" data-validate data-mail="sasagridneva013@gmail.com">
+        <textarea rows="2" placeholder="Отзыв или замечание" required aria-label="Отзыв или замечание"></textarea>
+        <input type="email" placeholder="Ваш e-mail" required aria-label="Ваш e-mail">
+        <button type="submit">Отправить</button>
+        <div class="fsucc">Спасибо!</div>
+      </form>
+    </div>
+  </div>
+  <div class="ft-b"><span>© 2026 Пилка</span><span>Разработчик: Гриднева Александра Денисовна, <a href="mailto:sasagridneva013@gmail.com" style="color:#fff">sasagridneva013@gmail.com</a></span></div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
